@@ -16,7 +16,7 @@ The *Model* is an abstraction representing the object(s) responsible for retriev
 
 # Getting Started
 
-1. Get [Rubberduck](https://rubberduckvba.com). No, seriously.
+1. Get [Rubberduck](https://rubberduckvba.com). Seriously, you'll need it.
 2. Download `MVVM.xlsm` from this repository and open it in Microsoft Excel, then press Alt+F11 to bring up the VBE.
 3. Add a new *user form* (`UserForm1`) and paste this code in:
 
